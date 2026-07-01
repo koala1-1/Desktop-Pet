@@ -1,0 +1,15 @@
+node_modules/
+dist/
+dist-electron/
+release/
+.vite/
+*.log
+*.tmp
+.agents/
+.codex/
+context/
+workspace/
+drafts/
+project-memory/
+猫猫素材/
+素材分类/

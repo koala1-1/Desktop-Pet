@@ -1,0 +1,18 @@
+{
+  "pets": [
+    {
+      "id": "facai",
+      "name": "\u53d1\u8d22",
+      "defaultSize": 140,
+      "initialPosition": { "x": 120, "y": 620 },
+      "actions": {
+        "idle": "assets/pets/facai/idle.png",
+        "sleep": "assets/pets/facai/sleep.png",
+        "eat": "assets/pets/shared/eat.png",
+        "play_fight": "assets/pets/shared/play-fight.png",
+        "edge_hide": "assets/pets/facai/idle.png",
+        "clicked": "assets/pets/facai/belly.png"
+      }
+    }
+  ]
+}

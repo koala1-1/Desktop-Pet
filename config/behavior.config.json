@@ -1,0 +1,16 @@
+{
+  "randomTickMs": 15000,
+  "idleMoveChance": 0.2,
+  "sleepChance": 0.08,
+  "eatChance": 0.03,
+  "edgeHideChance": 0,
+  "playFightChance": 0.16,
+  "playFightDistancePx": 260,
+  "playFightCooldownMs": 15000,
+  "interactionIdleGraceMs": 0,
+  "edgeSnapDistancePx": 40,
+  "safeMarginPx": 24,
+  "enableSound": false,
+  "enableAutoStart": false,
+  "enableSettingsPanel": false
+}

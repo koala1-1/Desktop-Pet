@@ -1,0 +1,8 @@
+{
+  "idle": { "loop": true, "durationMs": 4000, "fallback": "clicked" },
+  "sleep": { "loop": true, "durationMs": 12000, "fallback": "idle" },
+  "eat": { "loop": false, "durationMs": 6000, "fallback": "idle" },
+  "play_fight": { "loop": false, "durationMs": 8000, "fallback": "idle" },
+  "edge_hide": { "loop": true, "durationMs": 0, "fallback": "idle" },
+  "clicked": { "loop": false, "durationMs": 1800, "fallback": "idle" }
+}
